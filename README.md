@@ -26,6 +26,8 @@ Personal finance platform that transforms bank notifications from Gmail into str
 
 **React · TypeScript · Python · Firebase · Gmail API · Gemini**
 
+[Live demo](https://flowt-63536.web.app/) · [Source code](https://github.com/Isalvan/flowt)
+
 <a href="https://github.com/Isalvan/jobify-devel">
   <img src="./assets/jobify-card.svg" width="100%" alt="Jobify Devel project" />
 </a>
@@ -42,7 +44,7 @@ Modular backend connecting several personal applications through shared authenti
 
 **Laravel · PostgreSQL · Redis · Docker**
 
-<img src="./assets/zenith-card.svg" width="100%" alt="ZenithFit project" />
+<img src="./assets/zenith-card.svg" width="100%" alt="Zenith project" />
 
 Fitness tracking PWA with offline support, workout analytics, automated integrations and an MCP interface.
 

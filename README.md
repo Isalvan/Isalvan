@@ -1,7 +1,6 @@
 <p>
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/hero-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="./assets/hero-mobile-light.svg">
+  <source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
   <img src="./assets/hero-light.svg" width="100%" alt="Álvaro Berodia. Backend developer. I built a gym app that fines me for skipping: a skipped workout in Zenith becomes an event in Aether and a fine in Flowt.">
 </picture>
@@ -39,8 +38,7 @@ Your bank already emails you every time you pay. Flowt reads those emails, files
 
 <p>
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/aether-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="./assets/aether-mobile-light.svg">
+  <source media="(max-width: 600px)" srcset="./assets/aether-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/aether-dark.svg">
   <img src="./assets/aether-light.svg" width="100%" alt="Aether's modules: Zenith, Automation and Flowt sit on a shared Platform module with accounts, events, notifications, realtime, audit log and MCP servers. Underneath, PostgreSQL, Redis and RabbitMQ.">
 </picture>

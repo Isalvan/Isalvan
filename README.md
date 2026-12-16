@@ -1,74 +1,78 @@
-<div align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Álvaro Berodia — Backend Developer" />
-</div>
+<p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/hero-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/hero-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <img src="./assets/hero-light.svg" width="100%" alt="Álvaro Berodia. Backend developer. I built a gym app that fines me for skipping: a skipped workout in Zenith becomes an event in Aether and a fine in Flowt.">
+</picture>
+</p>
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/alvaro-berodia">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:aberodiag@gmail.com">Email</a>
-</div>
+I work with **Symfony, API Platform and FastAPI** in Cantabria, Spain, and study Computer Engineering at UNED. After work I build the apps I want to use: one for my money, one for my training, and the backend that lets one charge the other.
 
-## About me
+[LinkedIn](https://www.linkedin.com/in/alvaro-berodia) · [aberodiag@gmail.com](mailto:aberodiag@gmail.com)
 
-Backend developer from Cantabria, Spain, focused on **APIs, automation and event-driven systems**.
+<br>
 
-I currently work with **Symfony, API Platform, FastAPI, Docker and SQL databases**, while studying Computer Engineering at UNED. I also hold a Higher Technician degree in Web Application Development.
+## Flowt
 
-I enjoy turning everyday problems into software I actually use, with special attention to maintainability, security and data integrity.
-
-## Featured work
-
-<a href="https://github.com/Isalvan/flowt">
-  <img src="./assets/flowt-card.svg" width="100%" alt="Flowt project" />
+<p>
+<a href="https://flowt-63536.web.app/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/flowt-dark.webp">
+    <img src="./assets/flowt-light.webp" width="100%" alt="Flowt on desktop and phone with sample data: balance, wallets and how a paycheck was split">
+  </picture>
 </a>
+</p>
 
-Personal finance platform that transforms bank notifications from Gmail into structured movements and financial insights.
+Your bank already emails you every time you pay. Flowt reads those emails, files each payment and tells you whether you'll make it to payday.
 
-**React · TypeScript · Python · Firebase · Gmail API · Gemini**
+- IBANs, card numbers and ID numbers are redacted before an email reaches Gemini.
+- When it isn't sure about an email, it asks you instead of guessing.
 
-[Live demo](https://flowt-63536.web.app/) · [Source code](https://github.com/Isalvan/flowt)
+**[Try the demo, no account needed](https://flowt-63536.web.app/)** (in Spanish: press *Probar la demo*, then *Explorar en modo demo*) · [Source code](https://github.com/Isalvan/flowt)
 
+<sub>React · TypeScript · Python · Firebase · Gemini</sub>
+
+<br>
+
+## Aether
+
+<p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/aether-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/aether-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/aether-dark.svg">
+  <img src="./assets/aether-light.svg" width="100%" alt="Aether's modules: Zenith, Automation and Flowt sit on a shared Platform module with accounts, events, notifications, realtime, audit log and MCP servers. Underneath, PostgreSQL, Redis and RabbitMQ.">
+</picture>
+</p>
+
+The backend that replaces Firebase in both apps. It's a modular monolith: each app keeps its own module, and a skipped workout travels to the money side as an event.
+
+- Every event is saved in the same database transaction as the change that caused it, so a fine can't get lost if RabbitMQ is down.
+- More than 2,700 automated tests and static analysis run on every push to `main`. If they pass, it deploys to my VPS.
+
+<sub>Laravel · PostgreSQL · Redis · RabbitMQ · Docker · private repository</sub>
+
+<br>
+
+## Zenith
+
+<img src="./assets/zenith.webp" width="100%" alt="Zenith's public page, in Spanish: 'If you write it down, it counts', next to a printed receipt of a sample training week with one missed day">
+
+The workout tracker I use at the gym. It saves sessions with no signal and syncs them later without duplicates. If I miss a planned day, Aether finds out.
+
+<sub>React · PWA · MCP · private repository</sub>
+
+<br>
+
+## Jobify
+
+<p>
 <a href="https://github.com/Isalvan/jobify-devel">
-  <img src="./assets/jobify-card.svg" width="100%" alt="Jobify Devel project" />
+  <img src="./assets/jobify.webp" width="100%" alt="Jobify's job search, with filters and sample job offers">
 </a>
+</p>
 
-Employment platform with role-based access, job applications, notifications, chat and a containerized development environment.
+My final project for the Web Application Development degree: a job board with four roles (candidate, company, employee and admin), applications, notifications and chat. [Source code](https://github.com/Isalvan/jobify-devel)
 
-**Laravel · React · MySQL · Docker · Nginx**
-
-## In the lab
-
-<img src="./assets/aether-card.svg" width="100%" alt="Aether project" />
-
-Modular backend connecting several personal applications through shared authentication, events and platform services.
-
-**Laravel · PostgreSQL · Redis · Docker**
-
-<img src="./assets/zenith-card.svg" width="100%" alt="Zenith project" />
-
-Fitness tracking PWA with offline support, workout analytics, automated integrations and an MCP interface.
-
-**React · Firebase · Vitest · GitHub Actions · MCP**
-
-## Toolbox
-
-<div align="center">
-
-![PHP](https://img.shields.io/badge/PHP-151C34?style=for-the-badge&logo=php&logoColor=9CAFFF)
-![Symfony](https://img.shields.io/badge/Symfony-151C34?style=for-the-badge&logo=symfony&logoColor=FFFFFF)
-![Laravel](https://img.shields.io/badge/Laravel-151C34?style=for-the-badge&logo=laravel&logoColor=FF5A5F)
-![FastAPI](https://img.shields.io/badge/FastAPI-151C34?style=for-the-badge&logo=fastapi&logoColor=00C7A3)
-![Python](https://img.shields.io/badge/Python-151C34?style=for-the-badge&logo=python&logoColor=FFD84D)
-![API Platform](https://img.shields.io/badge/API_Platform-151C34?style=for-the-badge&logo=api-platform&logoColor=00E5FF)
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-151C34?style=for-the-badge&logo=postgresql&logoColor=74B9FF)
-![MySQL](https://img.shields.io/badge/MySQL-151C34?style=for-the-badge&logo=mysql&logoColor=7CB7FF)
-![Redis](https://img.shields.io/badge/Redis-151C34?style=for-the-badge&logo=redis&logoColor=FF5A5F)
-![Docker](https://img.shields.io/badge/Docker-151C34?style=for-the-badge&logo=docker&logoColor=46A2F1)
-![Firebase](https://img.shields.io/badge/Firebase-151C34?style=for-the-badge&logo=firebase&logoColor=FFCA28)
-
-![TypeScript](https://img.shields.io/badge/TypeScript-151C34?style=for-the-badge&logo=typescript&logoColor=5AA9FF)
-![React](https://img.shields.io/badge/React-151C34?style=for-the-badge&logo=react&logoColor=61DAFB)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-151C34?style=for-the-badge&logo=github-actions&logoColor=7CB7FF)
-
-</div>
+<sub>Laravel · React · MySQL · Docker</sub>

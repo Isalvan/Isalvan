@@ -8,7 +8,7 @@
 
 I work with **Symfony, API Platform and FastAPI** in Cantabria, Spain, and study Computer Engineering at UNED. After work I build the apps I want to use: one for my money, one for my training, and the backend that lets one charge the other.
 
-[LinkedIn](https://www.linkedin.com/in/alvaro-berodia) · [aberodiag@gmail.com](mailto:aberodiag@gmail.com)
+**[Portfolio](https://aetherhub.es)** · [LinkedIn](https://www.linkedin.com/in/alvaro-berodia) · [aberodiag@gmail.com](mailto:aberodiag@gmail.com)
 
 <br>
 

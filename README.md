@@ -49,7 +49,9 @@ The backend that replaces Firebase in both apps. It's a modular monolith: each a
 - Every event is saved in the same database transaction as the change that caused it, so a fine can't get lost if RabbitMQ is down.
 - More than 2,700 automated tests and static analysis run on every push to `main`. If they pass, it deploys to my VPS.
 
-<sub>Laravel · PostgreSQL · Redis · RabbitMQ · Docker · private repository</sub>
+[Source code](https://github.com/Isalvan/aether-backend)
+
+<sub>Laravel · PostgreSQL · Redis · RabbitMQ · Docker</sub>
 
 <br>
 

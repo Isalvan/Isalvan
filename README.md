@@ -15,7 +15,7 @@ I work with **Symfony, API Platform and FastAPI** in Cantabria, Spain, and study
 ## Flowt
 
 <p>
-<a href="https://flowt-63536.web.app/">
+<a href="https://flowt.aetherhub.es/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/flowt-dark.webp">
     <img src="./assets/flowt-light.webp" width="100%" alt="Flowt on desktop and phone with sample data: balance, wallets and how a paycheck was split">
@@ -28,7 +28,7 @@ Your bank already emails you every time you pay. Flowt reads those emails, files
 - IBANs, card numbers and ID numbers are redacted before an email reaches Gemini.
 - When it isn't sure about an email, it asks you instead of guessing.
 
-**[Try the demo, no account needed](https://flowt-63536.web.app/)** (in Spanish: press *Probar la demo*, then *Explorar en modo demo*) · [Source code](https://github.com/Isalvan/flowt)
+**[Try the demo, no account needed](https://flowt.aetherhub.es/)** (in Spanish: press *Explorar en modo demo*) · [Source code](https://github.com/Isalvan/flowt)
 
 <sub>React · TypeScript · Python · Firebase · Gemini</sub>
 
@@ -55,11 +55,17 @@ The backend that replaces Firebase in both apps. It's a modular monolith: each a
 
 ## Zenith
 
-<img src="./assets/zenith.webp" width="100%" alt="Zenith's public page, in Spanish: 'If you write it down, it counts', next to a printed receipt of a sample training week with one missed day">
+<p>
+<a href="https://zenith.aetherhub.es/?demo">
+  <img src="./assets/zenith.webp" width="100%" alt="Zenith on desktop and phone with sample data: today's routine, this week's sessions, training volume and the achievements collection">
+</a>
+</p>
 
 The workout tracker I use at the gym. It saves sessions with no signal and syncs them later without duplicates. If I miss a planned day, Aether finds out.
 
-<sub>React · PWA · MCP · private repository</sub>
+**[Try the demo, no account needed](https://zenith.aetherhub.es/?demo)** (in Spanish, with a sample account) · [Source code](https://github.com/Isalvan/zenith-fit)
+
+<sub>React · TypeScript · Capacitor · MCP</sub>
 
 <br>
 

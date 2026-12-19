@@ -1,82 +1,67 @@
 <p>
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <img src="./assets/hero-light.svg" width="100%" alt="Álvaro Berodia. Backend developer. I built a gym app that fines me for skipping: a skipped workout in Zenith becomes an event in Aether and a fine in Flowt.">
-</picture>
+  <a href="https://aetherhub.es/">
+    <picture>
+      <source media="(max-width: 720px)" srcset="./assets/cantabria-mobile.svg">
+      <img src="./assets/cantabria.svg" width="100%" alt="Álvaro Berodia · Backend developer in Cantabria, Spain · Visit my portfolio">
+    </picture>
+  </a>
 </p>
 
-I work with **Symfony, API Platform and FastAPI** in Cantabria, Spain, and study Computer Engineering at UNED. After work I build the apps I want to use: one for my money, one for my training, and the backend that lets one charge the other.
-
-**[Portfolio](https://aetherhub.es)** · [LinkedIn](https://www.linkedin.com/in/alvaro-berodia) · [aberodiag@gmail.com](mailto:aberodiag@gmail.com)
-
-<br>
-
-## Flowt
+I build APIs with **Symfony, API Platform and FastAPI** in Cantabria, Spain, and study Computer Engineering at **UNED**.
 
 <p>
-<a href="https://flowt.aetherhub.es/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/flowt-dark.webp">
-    <img src="./assets/flowt-light.webp" width="100%" alt="Flowt on desktop and phone with sample data: balance, wallets and how a paycheck was split">
-  </picture>
-</a>
+  <a href="https://aetherhub.es/"><img src="./assets/portfolio.svg" height="36" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/alvaro-berodia"><picture><source media="(max-width: 420px)" srcset="./assets/linkedin-icon.svg"><img src="./assets/linkedin.svg" height="36" alt="LinkedIn"></picture></a>
+  <a href="mailto:aberodiag@gmail.com"><picture><source media="(max-width: 420px)" srcset="./assets/email-icon.svg"><img src="./assets/email.svg" height="36" alt="Email Álvaro at aberodiag@gmail.com"></picture></a>
 </p>
 
-Your bank already emails you every time you pay. Flowt reads those emails, files each payment and tells you whether you'll make it to payday.
+## Aether · Shared backend
 
-- IBANs, card numbers and ID numbers are redacted before an email reaches Gemini.
-- When it isn't sure about an email, it asks you instead of guessing.
-
-**[Try the demo, no account needed](https://flowt.aetherhub.es/)** (in Spanish: press *Explorar en modo demo*) · [Source code](https://github.com/Isalvan/flowt)
-
-<sub>React · TypeScript · Python · Firebase · Gemini</sub>
-
-<br>
-
-## Aether
+**I built a gym app that fines me for skipping workouts.** If I fall short of my weekly goal in Zenith, Aether calculates the penalty and Flowt moves that amount from my going-out budget to savings.
 
 <p>
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/aether-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/aether-dark.svg">
-  <img src="./assets/aether-light.svg" width="100%" alt="Aether's modules: Zenith, Automation and Flowt sit on a shared Platform module with accounts, events, notifications, realtime, audit log and MCP servers. Underneath, PostgreSQL, Redis and RabbitMQ.">
-</picture>
+  <a href="https://aetherhub.es/#historia">
+    <picture>
+      <source media="(max-width: 720px)" srcset="./assets/workout-mobile.svg">
+      <img src="./assets/workout.svg" width="100%" alt="Try the simulation. Zenith counts two of three workouts, Aether calculates a €5 penalty, and Flowt moves €5 from leisure to savings.">
+    </picture>
+  </a>
 </p>
 
-The backend that replaces Firebase in both apps. It's a modular monolith: each app keeps its own module, and a skipped workout travels to the money side as an event.
+Aether is a modular monolith built with **Laravel**. I save each event in the same **PostgreSQL** transaction as the change that triggered it. If **RabbitMQ** goes down, the event stays in the outbox until the worker can deliver it.
 
-- Every event is saved in the same database transaction as the change that caused it, so a fine can't get lost if RabbitMQ is down.
-- More than 2,700 automated tests and static analysis run on every push to `main`. If they pass, it deploys to my VPS.
+GitHub Actions runs the tests and static analysis on every push to `main`. Once they pass, it deploys Aether to my VPS.
 
-<sub>Laravel · PostgreSQL · Redis · RabbitMQ · Docker · private repository</sub>
+**[Simulate a week](https://aetherhub.es/#historia)** · [Code](https://github.com/Isalvan/aether-backend) · [Architecture](https://github.com/Isalvan/aether-backend/blob/main/PROJECT.md)
 
-<br>
+## Zenith & Flowt
 
-## Zenith
+Both demos are in Spanish and work without an account. In Flowt, choose *Explorar en modo demo*.
 
-<p>
-<a href="https://zenith.aetherhub.es/?demo">
-  <img src="./assets/zenith.webp" width="100%" alt="Zenith on desktop and phone with sample data: today's routine, this week's sessions, training volume and the achievements collection">
-</a>
+<p align="center">
+  <a href="https://zenith.aetherhub.es/?demo"><picture><source media="(max-width: 600px)" srcset="./assets/zenith-mobile.jpg"><img src="./assets/zenith.webp" width="48%" alt="Try Zenith with sample data. See today’s workout and weekly progress."></picture></a>&nbsp;
+  <a href="https://flowt.aetherhub.es/"><picture><source media="(max-width: 600px)" srcset="./assets/flowt-mobile.png"><source media="(prefers-color-scheme: dark)" srcset="./assets/flowt-dark.webp"><img src="./assets/flowt-light.webp" width="48%" alt="Open Flowt to explore a sample monthly budget and savings wallets."></picture></a>
 </p>
 
-The workout tracker I use at the gym. It saves sessions with no signal and syncs them later without duplicates. If I miss a planned day, Aether finds out.
+### Zenith · Workout tracker
 
-**[Try the demo, no account needed](https://zenith.aetherhub.es/?demo)** (in Spanish, with a sample account) · [Source code](https://github.com/Isalvan/zenith-fit)
+I plan my week and log workouts offline. Zenith keeps the same session ID across sync attempts, so retries don’t duplicate workouts.
 
-<sub>React · TypeScript · Capacitor · MCP</sub>
+**[Try Zenith](https://zenith.aetherhub.es/?demo)** · [Code](https://github.com/Isalvan/zenith-fit) · React · JavaScript
 
-<br>
+### Flowt · Personal finance
 
-## Jobify
+Flowt turns bank emails into transactions. It redacts IBANs, card numbers and ID numbers before Gemini reads the email and flags uncertain matches for review.
 
-<p>
-<a href="https://github.com/Isalvan/jobify-devel">
-  <img src="./assets/jobify.webp" width="100%" alt="Jobify's job search, with filters and sample job offers">
-</a>
-</p>
+**[Try Flowt](https://flowt.aetherhub.es/)** · [Code](https://github.com/Isalvan/flowt) · TypeScript · Python
 
-My final project for the Web Application Development degree: a job board with four roles (candidate, company, employee and admin), applications, notifications and chat. [Source code](https://github.com/Isalvan/jobify-devel)
+## Jobify · Job board
 
-<sub>Laravel · React · MySQL · Docker</sub>
+I built Jobify for my web development degree. Candidates can apply for jobs, chat with employers and track applications.
+
+**[Code](https://github.com/Isalvan/jobify-devel)** · Laravel · React · MySQL · Docker
+
+<details>
+  <summary>Preview the job search</summary>
+  <p><a href="https://github.com/Isalvan/jobify-devel"><img src="./assets/jobify.webp" width="100%" alt="Jobify search filters and sample job listings"></a></p>
+</details>

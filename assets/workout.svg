@@ -27,7 +27,7 @@
   </g>
   <g id="socket"><circle r="5" fill="#fff"/><circle r="2" stroke="none" fill="#232220"/></g>
  </defs>
- 
+
 <defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.35" fill="#d6d3c8"/></pattern></defs>
 <rect width="1440" height="390" fill="url(#grid)"/>
 <style>

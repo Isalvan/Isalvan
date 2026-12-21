@@ -55,6 +55,23 @@ Flowt turns bank emails into transactions. It redacts IBANs, card numbers and ID
 
 **[Try Flowt](https://flowt.aetherhub.es/)** · [Code](https://github.com/Isalvan/flowt) · TypeScript · Python
 
+## Aldea Aether · AI village
+
+**Ten villagers trade, fight, fall in love and vote on their own laws.** A language model running on my PC decides what each one wants to do, based on their personality and memories.
+
+<p>
+  <a href="https://github.com/Isalvan/aldea-aether">
+    <picture>
+      <source media="(max-width: 720px)" srcset="./assets/aldea-mobile.webp">
+      <img src="./assets/aldea.webp" width="100%" alt="Aldea Aether on desktop and mobile. A pixel-art village with its ten residents around the main square.">
+    </picture>
+  </a>
+</p>
+
+The model proposes and the **FastAPI** server decides: it checks every action before applying it. When the model slows down, the queue asks for fewer decisions. If it goes offline, the village carries on with rules.
+
+**[Code](https://github.com/Isalvan/aldea-aether)** · Python · WebSockets · SQLite · Ollama · React · Phaser
+
 ## Jobify · Job board
 
 I built Jobify for my web development degree. Candidates can apply for jobs, chat with employers and track applications.

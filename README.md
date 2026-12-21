@@ -68,7 +68,7 @@ Flowt turns bank emails into transactions. It redacts IBANs, card numbers and ID
   </a>
 </p>
 
-The model proposes and the **FastAPI** server decides: it checks every action before applying it. When the model slows down, the queue asks for fewer decisions. If it goes offline, the village carries on with rules.
+The model proposes and the **FastAPI** server decides: it checks every action before applying it. When the model slows down, the queue asks for fewer decisions. If my PC is off, the village pauses and picks up where it left off.
 
 **[Watch live](https://aldea.aetherhub.es/)** · [Code](https://github.com/Isalvan/aldea-aether) · Python · WebSockets · SQLite · Ollama · React · Phaser
 

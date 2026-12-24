@@ -47,13 +47,30 @@ Both demos are in Spanish and work without an account. In Flowt, choose *Explora
 
 I plan my week and log workouts offline. Zenith keeps the same session ID across sync attempts, so retries don’t duplicate workouts.
 
-**[Try Zenith](https://zenith.aetherhub.es/?demo)** · [Code](https://github.com/Isalvan/zenith-fit) · React · JavaScript
+**[Try Zenith](https://zenith.aetherhub.es/?demo)** · [Code](https://github.com/Isalvan/zenith-fit) · React · TypeScript
 
 ### Flowt · Personal finance
 
 Flowt turns bank emails into transactions. It redacts IBANs, card numbers and ID numbers before Gemini reads the email and flags uncertain matches for review.
 
 **[Try Flowt](https://flowt.aetherhub.es/)** · [Code](https://github.com/Isalvan/flowt) · TypeScript · Python
+
+## Aether Radar · Price tracker
+
+**It tells me when to buy something: when the price is good and I have the money.** Radar checks each product once a day, compares it with its own price history and reads my Flowt savings wallets.
+
+<p>
+  <a href="https://radar.aetherhub.es/">
+    <picture>
+      <source media="(max-width: 720px)" srcset="./assets/radar-mobile.webp">
+      <img src="./assets/radar.webp" width="100%" alt="Try Aether Radar with sample data. Headphones are ready to buy at €279, and the products below are still waiting for a better price or more savings.">
+    </picture>
+  </a>
+</p>
+
+The API runs on **Symfony** and **API Platform**. Radar flags doubtful discounts by comparing the crossed-out price with the lowest one from the previous 30 days. If a shop's price isn't clear, it asks me instead of guessing.
+
+**[Try Radar](https://radar.aetherhub.es/)** (in Spanish, choose *Probar la demo*) · [Code](https://github.com/Isalvan/aether-radar) · PHP · PostgreSQL · Svelte · TypeScript
 
 ## Aldea Aether · AI village
 
